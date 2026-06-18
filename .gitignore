@@ -1,0 +1,10 @@
+*.exe
+*.log
+*.out
+target/
+.cargo/
+sysguard.json
+api/api.log
+api/api.err
+agent/sysguard-agent.exe
+api/sysguard-api.exe

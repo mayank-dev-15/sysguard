@@ -1,0 +1,25 @@
+* { margin:0; padding:0; box-sizing:border-box }
+body { font-family:system-ui,-apple-system,sans-serif; background:#0d1117; color:#c9d1d9; padding:20px }
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; border-bottom:1px solid #30363d; padding-bottom:12px }
+h1 { font-size:24px; font-weight:600; color:#58a6ff }
+h2 { font-size:16px; font-weight:500; margin-bottom:12px; color:#8b949e }
+.status-bar { display:flex; gap:20px; color:#8b949e; font-size:14px }
+#gaugeSection { display:flex; gap:20px; flex-wrap:wrap; margin-bottom:24px }
+.gauge { text-align:center }
+.gauge canvas { display:block; margin:0 auto }
+.gauge label { display:block; margin-top:8px; font-weight:500; color:#c9d1d9 }
+
+section { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin-bottom:20px }
+
+#cpuChart { width:100%; height:auto; background:#0d1117; border-radius:4px }
+
+#processTable { width:100%; border-collapse:collapse; font-size:13px }
+#processTable th { text-align:left; padding:8px 12px; border-bottom:2px solid #30363d; color:#8b949e; font-weight:500 }
+#processTable td { padding:6px 12px; border-bottom:1px solid #21262d }
+#processTable tbody tr:hover { background:#1c2128 }
+
+#alertList { font-size:13px }
+.alert-item { padding:8px 12px; border-left:3px solid #d29922; margin-bottom:6px; background:#1c2128; border-radius:0 4px 4px 0 }
+.alert-item.critical { border-left-color:#f85149 }
+.alert-item .alert-time { color:#8b949e; font-size:11px }
+.alert-item .alert-msg { color:#c9d1d9 }

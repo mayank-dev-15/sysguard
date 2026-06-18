@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SysGuard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>SysGuard</h1>
+  <div class="status-bar">
+    <span id="agentCount">0 agents</span>
+    <span id="lastUpdate">waiting...</span>
+  </div>
+</header>
+
+<main>
+  <section id="gaugeSection">
+    <div class="gauge"><canvas id="gaugeCpu" width="180" height="180"></canvas><label>CPU</label></div>
+    <div class="gauge"><canvas id="gaugeMem" width="180" height="180"></canvas><label>Memory</label></div>
+    <div class="gauge"><canvas id="gaugeDisk" width="180" height="180"></canvas><label>Disk</label></div>
+    <div class="gauge"><canvas id="gaugeNet" width="180" height="180"></canvas><label>Network</label></div>
+  </section>
+
+  <section id="chartSection">
+    <h2>CPU History (last 60s)</h2>
+    <canvas id="cpuChart" width="800" height="250"></canvas>
+  </section>
+
+  <section id="processSection">
+    <h2>Top Processes</h2>
+    <div id="processTableWrap"><table id="processTable"><thead><tr><th>Name</th><th>PID</th><th>CPU%</th><th>Memory</th></tr></thead><tbody id="processBody"></tbody></table></div>
+  </section>
+
+  <section id="alertSection">
+    <h2>Alerts</h2>
+    <div id="alertList"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
